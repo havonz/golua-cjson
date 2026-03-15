@@ -1,0 +1,2 @@
+golua: 1de6171e59db11713ce0e7f9ccbbba95f5ccad15
+openresty/lua-cjson: c305d55c7f321c01b4d135ef6d41879fd5f8e9f5
